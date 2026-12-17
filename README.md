@@ -78,3 +78,6 @@ regenera todo `data/`. Si ya tienes el zip:
 - Selección de sitios agrivoltaicos y zonas de generación distribuida por
   municipio, cruzando después radiación, uso de suelo y red eléctrica
   (capas que este producto no trae).
+
+## Nota sobre archivos divididos en el repo
+Por límites de tamaño de subida, en GitHub las localidades van en `data/localidades_parte1de3.geojson` a `parte3de3` (51,848 centroides en total) y los puntos rurales en cuatro CSV `*_parte1de2.csv` / `*_parte2de2.csv` (291,757 puntos en total). El script regenera las capas completas sin dividir.
