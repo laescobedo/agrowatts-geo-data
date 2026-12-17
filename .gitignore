@@ -1,0 +1,4 @@
+# Original INEGI download (240 MB) — regenerado por scripts/descargar_y_procesar.py
+descargas/
+__pycache__/
+.venv/
